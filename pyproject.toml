@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "creativity-engine-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "Creativity Engine Mcp: find bisociations (Find creative bisociations between two concepts (Koestler's ); assess creativity (Score an idea across 5 creativity dimensions: novelty, utili); compute novelty (Compute novelty score by comparing against known solutions i); suggest exploration (Suggest unexplored conceptual territories for creative explo). pip install creativity-engine-mcp."
 license = {file = "LICENSE"}
@@ -25,6 +25,7 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+creativity-engine-mcp = "server:main"
 creativity_engine_mcp = "server:main"
 
 [tool.pytest.ini_options]
