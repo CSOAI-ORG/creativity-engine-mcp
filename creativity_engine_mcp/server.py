@@ -3,7 +3,7 @@
 Creativity Engine MCP — MEOK AI Labs. Bisociation, novelty scoring, QD archive, exploration."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, os, random, math, hashlib
 from datetime import datetime, timezone
